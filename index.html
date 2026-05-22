@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+</body>
+
+<script>
+//ARRAY
+
+let nomes = ["Beatriz", "Teresa", "Inês", "Diana", "Clarice"];
+console.log(nomes[0]);
+
+//////////
+
+let cores = ["Azul", "Verde", "Rosa", "Amarelo"];
+console.log(cores[cores.length - 1]);
+
+//////////
+
+let frutas = ["Melão", "Maçã"];
+frutas.push("Kiwi");
+console.log(frutas.length);
+
+//////////
+
+let numeros = [2, 4, 6, 8, 10];
+for (let i = 0; i < numeros.length; i++) {
+    console.log(numeros[i]);
+}
+
+//////////
+
+//OBJETO
+
+let pessoa = {
+    nome: "Pedro",
+    idade: 20,
+    cidade: "Recife"
+};
+console.log(pessoa.nome);
+
+//////////
+
+pessoa.idade = 29;
+console.log(pessoa);
+
+//////////
+
+pessoa.profissao = "Programador";
+console.log(pessoa);
+
+//////////
+
+let carro = {
+    marca: "Fiat",
+    modelo: "Pulse",
+    ano: 2021,
+    cor: "Preto"
+};
+
+//////////
+
+//OBJETO E ARRAY
+
+let alunos = [
+    { nome: "Helena", nota: 8.5 },
+    { nome: "Mariana", nota: 9.0 },
+    { nome: "Gisele", nota: 7.0 }
+];
+console.log(alunos[0].nota);
+
+//////////
+
+alunos.push({ nome: "Beatriz", nota: 9.5 });
+
+//////////
+
+for (let i = 0; i < alunos.length; i++) {
+    console.log(alunos[i].nome);
+}
+</script>
+
+</html>
